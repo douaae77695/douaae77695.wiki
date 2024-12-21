@@ -5,17 +5,6 @@ Welcome to douaae77695's Wiki!
 About Me
 Hello, I'm Douaa! I'm deeply passionate about technology, with a focus on programming, development, systems, networking, and cybersecurity. I thrive on tackling complex challenges and continuously learning new skills.
 
-Table of Contents
-Overview
-
-Projects
-
-Skills and Expertise
-
-Blog and Articles
-
-Contact Me :https://#contact-medouaaaboutaleb@gmail.com
-
 Overview
 This Wiki is dedicated to sharing my journey in tech, showcasing my projects, and providing valuable resources for fellow tech enthusiasts. Whether you're here to collaborate, learn, or just explore, I hope you find something useful!
 
